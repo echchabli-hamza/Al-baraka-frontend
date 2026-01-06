@@ -1,0 +1,23 @@
+<div class="min-h-screen bg-gray-100 flex flex-col">
+  <!-- Navbar -->
+  <nav class="bg-blue-600 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex space-x-4">
+          <a routerLink="/client/dashboard" class="px-3 py-2 rounded hover:bg-blue-500">Dashboard</a>
+          <a routerLink="/client/operations" class="px-3 py-2 rounded hover:bg-blue-500">Operations</a>
+          <a routerLink="/client/operations-list" class="px-3 py-2 rounded hover:bg-blue-500">Operations List</a>
+          <a routerLink="/client/document" class="px-3 py-2 rounded hover:bg-blue-500">Document</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-6">
+    <h1 class="text-3xl font-bold mb-6">Dash</h1>
+    
+    <!-- Router outlet for child pages -->
+    <router-outlet></router-outlet>
+  </main>
+</div>
